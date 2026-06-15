@@ -1,10 +1,12 @@
 # Hi 👋
 
-### Currently Learning:
+## Currently Learning:
 
--> Python
+- Python
 
-##
+- HTML
 
-I have some knowledge of HTML & CSS
+- CSS
+
+- SwiftUI
 
