@@ -1,16 +1,19 @@
 <h1 align="center">Hi 👋, I'm Max</h1>
 <h3 align="center">Student | T-Level in Digital Software Development</h3>
 
-- 🔭 I’m currently working on [Currency Converter](https://github.com/mmurphy0/Currency-Converter-App.git)
-
-- 👨‍💻 All of my projects are available on my [GitHub](https://github.com/mmurphy0)
-
-- ⚡ Fun fact **I support Liverpool FC**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/max-murphy-a31920397?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank"> LinkedIn</a>
-</p>
+<h3 align="left">Featured Project:</h3>
+<a href="https://github.com/mmurphy0/Currency-Converter-App.git" target="_blank">Currency Converter</a>
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=flat&logo=python&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat&logo=api&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+
+<h3 align="left">Connect with me:</h3>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/max-murphy-a31920397?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
