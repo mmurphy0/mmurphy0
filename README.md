@@ -2,7 +2,7 @@
 <h3 align="center">Student | T-Level in Digital Software Development</h3>
 
 <h3 align="left">Featured Project:</h3>
-<a href="https://github.com/mmurphy0/Currency-Converter-App.git" target="_blank">Currency Converter</a>
+<a href="https://github.com/mmurphy0/Currency-Converter-App.git" target="_blank">Currency Converter App</a>
 
 <h3 align="left">Languages and Tools:</h3>
 
@@ -12,6 +12,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 <h3 align="left">Connect with me:</h3>
 
