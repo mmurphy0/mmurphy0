@@ -1,8 +1,9 @@
 <h1 align="center">Hi 👋, I'm Max</h1>
 <h3 align="center">Student | T-Level in Digital Software Development</h3>
 
-<h3 align="left">Featured Project:</h3>
-<a href="https://github.com/mmurphy0/Currency-Converter-App.git" target="_blank">Currency Converter App</a>
+<h3 align="left">Featured Projects:</h3>
+<a href="https://github.com/mmurphy0/Currency-Converter-App.git" target="_blank">Currency Converter App</a><br>
+<a href="https://github.com/mmurphy0/Favourite-Albums-Page.git" target="_blank">Favourite Albums Page</a>
 
 <h3 align="left">Languages and Tools:</h3>
 
